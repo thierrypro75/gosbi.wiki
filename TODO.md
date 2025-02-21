@@ -1,7 +1,7 @@
 A continuer
 
 2. Sales Tracking System:
-   - Sales transaction recording
+   _- Sales transaction recording_ (done)
    - Revenue calculation and reporting
    - Performance metrics dashboard
    - Historical data analysis
